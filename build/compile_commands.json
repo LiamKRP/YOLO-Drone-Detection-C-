@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/Users/liamkrp/Liam/Coding/C++/Drone YOLO Inference/build",
+  "command": "/usr/bin/clang++  -I/opt/homebrew/include/onnxruntime -I\"/Users/liamkrp/Liam/Coding/C++/Drone YOLO Inference/src/inference\" -isystem /opt/opencv-gst/include/opencv4 -g -std=gnu++17 -arch arm64 -o CMakeFiles/inference_app.dir/src/inference/main.cpp.o -c \"/Users/liamkrp/Liam/Coding/C++/Drone YOLO Inference/src/inference/main.cpp\"",
+  "file": "/Users/liamkrp/Liam/Coding/C++/Drone YOLO Inference/src/inference/main.cpp",
+  "output": "CMakeFiles/inference_app.dir/src/inference/main.cpp.o"
+},
+{
+  "directory": "/Users/liamkrp/Liam/Coding/C++/Drone YOLO Inference/build",
+  "command": "/usr/bin/clang++  -I/opt/homebrew/include/onnxruntime -I\"/Users/liamkrp/Liam/Coding/C++/Drone YOLO Inference/src/inference\" -isystem /opt/opencv-gst/include/opencv4 -g -std=gnu++17 -arch arm64 -o CMakeFiles/inference_app.dir/src/inference/yolo_detector.cpp.o -c \"/Users/liamkrp/Liam/Coding/C++/Drone YOLO Inference/src/inference/yolo_detector.cpp\"",
+  "file": "/Users/liamkrp/Liam/Coding/C++/Drone YOLO Inference/src/inference/yolo_detector.cpp",
+  "output": "CMakeFiles/inference_app.dir/src/inference/yolo_detector.cpp.o"
+},
+{
+  "directory": "/Users/liamkrp/Liam/Coding/C++/Drone YOLO Inference/build",
+  "command": "/usr/bin/clang++  -I/opt/homebrew/include/onnxruntime -I\"/Users/liamkrp/Liam/Coding/C++/Drone YOLO Inference/src/inference\" -isystem /opt/opencv-gst/include/opencv4 -g -std=gnu++17 -arch arm64 -o CMakeFiles/inference_app.dir/src/inference/tracker.cpp.o -c \"/Users/liamkrp/Liam/Coding/C++/Drone YOLO Inference/src/inference/tracker.cpp\"",
+  "file": "/Users/liamkrp/Liam/Coding/C++/Drone YOLO Inference/src/inference/tracker.cpp",
+  "output": "CMakeFiles/inference_app.dir/src/inference/tracker.cpp.o"
+}
+]

@@ -1,0 +1,3 @@
+/Users/liamkrp/Liam/Coding/C++/Drone YOLO Inference/build/CMakeFiles/inference_app.dir
+/Users/liamkrp/Liam/Coding/C++/Drone YOLO Inference/build/CMakeFiles/edit_cache.dir
+/Users/liamkrp/Liam/Coding/C++/Drone YOLO Inference/build/CMakeFiles/rebuild_cache.dir
